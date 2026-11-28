@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="쏠플레이(SsolPlay) - 솔루션 비제트의 모바일 멀티 웹 브라우저. 미니 창 멀티태스킹, PiP 지원, 다크 모드, 개인정보 보호 기능을 제공합니다.">
+  <meta property="og:title" content="쏠플레이(SsolPlay) - 솔루션 비제트">
+  <meta property="og:description" content="솔루션 비제트의 모바일 멀티 웹 브라우저">
+  <meta property="og:image" content="https://solbz.co.kr/images/ssolplay-logo.png">
+  <meta property="og:url" content="https://solbz.co.kr/ssolplay.html">
+  <title>쏠플레이(SsolPlay) - 솔루션 비제트</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+  <link rel="icon" type="image/png" sizes="32x32" href="images/ssolplay-logo.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/ssolplay-logo.png">
+</head>
+
+<body>
+  <!-- 헤더 -->
+  <div class="container">
+    <header class="header">
+      <h1 class="logo"><a href="index.html">Solution BZ</a></h1>
+      <nav class="nav">
+        <ul>
+          <li class="nav-dropdown">
+            <span class="nav-dropdown-toggle">전체 프로그램</span>
+            <ul class="nav-dropdown-menu">
+              <li><a href="bss.html">BZ SMB Settings</a></li>
+              <li><a href="solar.html">Solar BZ</a></li>
+              <li><a href="ssolzip.html">쏠집(SSolZip)</a></li>
+              <li><a href="ssolview.html">쏠뷰(SSolView)</a></li>
+              <li><a href="ssolplay.html">쏠플레이(SsolPlay)</a></li>
+              <li><a>웹 기반 에이전트 AI(출시 예정)</a></li>
+            </ul>
+          </li>
+          <li><a href="profile.html">대표 소개</a></li>
+          <li><a href="blogs.html">블로그</a></li>
+          <li><a href="index.html#contact">제품 및 강의 문의</a></li>
+        </ul>
+      </nav>
+    </header>
+  </div>
+
+  <!-- 프로그램 상세 -->
+  <section class="program-detail" id="program-detail">
+    <div class="inner">
+      <div class="program-detail-hero">
+        <div style="margin-bottom: 16px;">
+          <img src="images/ssolplay-logo.png" alt="쏠플레이 로고" style="width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 6px 18px rgba(0, 42, 74, 0.18);" />
+        </div>
+        <span class="program-detail-badge">Android용 · 모바일 멀티 웹 브라우저</span>
+        <h2>쏠플레이 (SsolPlay)</h2>
+        <p class="program-detail-tagline">
+          솔루션 비제트의 모바일 멀티 웹 브라우저
+        </p>
+        <div class="program-detail-btns">
+          <a href="ssolplay-privacy.html" class="btn-primary">개인정보처리방침</a>
+          <a href="mailto:mail@solbz.co.kr?subject=%5B%EC%8F%A0%ED%94%8C%EB%A0%88%EC%9D%B4%20%EB%AC%B8%EC%9D%98%5D" class="btn-secondary">고객지원 이메일 문의</a>
+        </div>
+      </div>
+
+      <article class="program-detail-section">
+        <h3>주요 기능</h3>
+        <ul>
+          <li><strong>듀얼 슬롯 멀티태스킹 브라우징 :</strong> 하나의 화면에서 미디어를 미니 창으로 축소해 띄워두고 다른 웹페이지를 동시에 탐색할 수 있습니다.</li>
+          <li><strong>Android PiP(Picture-in-Picture) 지원 :</strong> 다른 앱을 사용하는 중에도 작은 화면으로 자연스럽게 멀티태스킹할 수 있습니다.</li>
+          <li><strong>다크 / 라이트 모드 :</strong> 눈의 피로를 줄여주는 다크 모드와 라이트 모드를 원터치로 전환할 수 있습니다.</li>
+          <li><strong>사용자 선택형 웹 프라이버시 보호 :</strong> 범용 트래커·팝업 차단 옵션을 사용자가 직접 켜고 끌 수 있으며, HTTPS 보안 통신을 기본 적용합니다.</li>
+          <li><strong>기기 내 로컬 저장 :</strong> 북마크, 방문 기록 및 환경설정은 별도 외부 서버로 전송하지 않고 사용자 기기 내부에만 안전하게 저장됩니다.</li>
+        </ul>
+      </article>
+
+      <article class="program-detail-section program-detail-notice">
+        <h3>지원 환경 및 정책 안내</h3>
+        <ul>
+          <li>지원 운영체제 : Android 8.0 (API 26) 이상</li>
+          <li>패키지명 : <code>com.ssolplay.browser</code></li>
+          <li>개인정보처리방침 : <a href="ssolplay-privacy.html">https://solbz.co.kr/ssolplay-privacy.html</a></li>
+          <li>광고 판매자 인증 : <a href="app-ads.txt">https://solbz.co.kr/app-ads.txt</a></li>
+        </ul>
+      </article>
+
+      <article class="program-detail-section" id="opensource">
+        <h3>오픈소스 라이선스 고지</h3>
+        <p>
+          쏠플레이(SsolPlay)는 다음의 오픈소스 라이브러리 및 공식 SDK를 포함하고 있습니다.
+        </p>
+        <ul>
+          <li>AndroidX Core, Lifecycle, Activity, WebKit — Apache License 2.0</li>
+          <li>Jetpack Compose &amp; Material Icons Extended — Apache License 2.0</li>
+          <li>Kotlin Standard Library &amp; Coroutines — Apache License 2.0</li>
+          <li>Google Mobile Ads SDK &amp; User Messaging Platform(UMP) SDK — Google Terms of Service</li>
+        </ul>
+      </article>
+
+      <article class="program-detail-section" id="support">
+        <h3>고객지원 및 문의</h3>
+        <p>
+          앱 사용 중 오류 제보, 기능 개선 제안, 개인정보 및 저작권 관련 문의는 아래 이메일로 연락해 주시면 신속히 확인하여 안내해 드리겠습니다.
+        </p>
+        <ul>
+          <li>개발사 : 솔루션 비제트 (Solution Bizet)</li>
+          <li>문의 이메일 : <a href="mailto:mail@solbz.co.kr">mail@solbz.co.kr</a></li>
+        </ul>
+        <div class="program-detail-btns">
+          <a href="mailto:mail@solbz.co.kr?subject=%5B%EC%8F%A0%ED%94%8C%EB%A0%88%EC%9D%B4%20%EB%AC%B8%EC%9D%98%5D" class="btn-primary">이메일 문의하기</a>
+          <a href="index.html#programs" class="btn-secondary">전체 프로그램 보기</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 하단 : 사업자 정보 -->
+  <footer class="footer">
+    <div class="inner">
+      <div>
+        <img class="ftr_logo" src="images/logo.png" alt="솔루션 비제트 로고" />
+      </div>
+      <div class="info">
+        <ul>
+          <li>회사명 : 솔루션 비제트</li>
+          <li>대표자 : 박영</li>
+          <li>주소 : 서울특별시 마포구 성미산로1길68-24 101호</li>
+          <li>이메일 : mail@solbz.co.kr </li>
+        </ul>
+        <ul>
+          <li>팩스 : 0504-229-2760</li>
+          <li>사업자등록번호 : 123-65-20119</li>
+          <li>통신판매업신고 : 제 2024-경남김해-0729 호</li>
+        </ul>
+      </div>
+      <p>COPYRIGHT (c) 솔루션 비제트 ALL RIGHTS RESERVED.</p>
+      <p>저작권 관련 수정 필요 내용이 있을 경우 이메일 혹은 전화로 연락 주시면 최대한 빠르게 수정 진행하겠습니다.</p>
+      <p class="footer-privacy">개인정보처리방침 안내 : <a href="privacy.html">웹사이트 개인정보처리방침</a> · <a href="ssolplay-privacy.html">쏠플레이 앱 개인정보처리방침</a></p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
