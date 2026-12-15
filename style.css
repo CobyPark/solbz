@@ -1463,7 +1463,7 @@ h2 {
 
 .footer {
   background-color: #424242;
-  padding: 25px 0 60px;
+  padding: 25px 0 130px;
 }
 
 .footer .ftr_logo {
@@ -1686,7 +1686,7 @@ h2 {
   }
 
   .footer {
-    padding: 20px 15px;
+    padding: 20px 15px 115px;
   }
 
   .footer .ftr_logo {
@@ -2162,4 +2162,15 @@ h2 {
 @media (max-width: 768px) {
   .blog-guide-index { padding: 20px; }
   .blog-post pre { padding: 14px; font-size: .8rem; }
+}
+
+/* A-ADS 728x90 하단 Sticky 배너 모바일 뷰포트 넘침 방지 */
+@media (max-width: 740px) {
+  #aadsstickymxo10nn7 + div > div {
+    max-width: 100vw !important;
+  }
+  #aadsstickymxo10nn7 + div #frame {
+    max-width: 100vw !important;
+    overflow-x: auto;
+  }
 }
