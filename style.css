@@ -470,7 +470,22 @@ body {
 
 .program-detail-btns {
   display: flex;
+  flex-wrap: wrap;
   gap: 12px;
+}
+
+.program-detail-visual {
+  margin-top: 32px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e6edf3;
+  box-shadow: 0 8px 24px rgba(15, 32, 53, 0.08);
+}
+
+.program-detail-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .program-detail-btns .btn-primary,
@@ -2076,6 +2091,8 @@ h2 {
 .card-icon.system { background: #e8f4fd; color: #1a7fc1; }
 .card-icon.util   { background: #fdf0e8; color: #c17a1a; }
 .card-icon.business { background: #e8fdf0; color: #1ac170; }
+.card-icon.mobile { background: #e6eff7; color: #0c2f52; }
+.card-icon.mobile img { padding: 4px; border-radius: 10px; }
 
 .card-info { flex: 1; }
 .card-info h3 { font-size: 1rem; font-weight: 600; margin-bottom: 4px; }
