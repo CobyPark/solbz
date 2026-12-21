@@ -3,15 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="쏠뷰(SSolView) - Windows 환경에서 사용할 수 있으며 상업적 사용이 가능한 사진 뷰어입니다.">
+  <meta name="description" content="쏠뷰(SSolView) v1.0.0 - 별도 코덱 설치 없이 JPEG, PNG, WebP, GIF, APNG, AVIF, HEIC 등 25종 이미지 포맷을 빠르게 여는 상업적 사용 가능한 Windows 전용 사진 뷰어입니다.">
+  <meta property="og:title" content="쏠뷰(SSolView) v1.0.0 - 솔루션 비제트">
+  <meta property="og:description" content="25종 이미지 포맷을 빠르고 가볍게 여는 Windows 전용 무료 사진 뷰어 (상업적 사용 가능)">
+  <meta property="og:image" content="https://solbz.co.kr/images/programs/ssolview_real.png">
+  <meta property="og:url" content="https://solbz.co.kr/ssolview.html">
   <title>쏠뷰(SSolView) - 솔루션 비제트</title>
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="https://code.jquery.com/jquery-latest.min.js"></script>
   <!-- 파비콘 -->
-  <link rel="icon" type="image/png" sizes="32x32" href="images/logo2.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="images/logo2.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/programs/ssolview-logo.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/programs/ssolview-logo.png">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8588372040849412"
     crossorigin="anonymous"></script>
 </head>
@@ -46,46 +50,136 @@
   <section class="program-detail" id="program-detail">
     <div class="inner">
       <div class="program-detail-hero">
-        <span class="program-detail-badge">Windows용 · 상업적 사용 가능</span>
-        <h2>쏠뷰(SSolView)</h2>
+        <div style="margin-bottom: 16px;">
+          <img src="images/programs/ssolview-logo.png" alt="쏠뷰 로고" style="width: 84px; height: 84px; border-radius: 20px; background: #fff; padding: 8px; box-sizing: border-box; box-shadow: 0 6px 18px rgba(0, 42, 74, 0.14);" />
+        </div>
+        <span class="program-detail-badge">Windows x64 · 상업적 사용 가능</span>
+        <h2>쏠뷰(SSolView) <span class="program-detail-version">v1.0.0</span></h2>
         <p class="program-detail-tagline">
-          사진을 열고 감상할 수 있는 Windows용 사진 뷰어 프로그램
+          별도 코덱 설치 없이 25종 이미지 포맷을 빠르고 가볍게 열어보는 Windows 전용 네이티브 사진 뷰어
         </p>
         <div class="program-detail-btns">
           <a href="#ssolview-download" class="btn-primary">다운로드 안내</a>
-          <a href="#usage" class="btn-secondary">사용 방법</a>
+          <a href="#usage" class="btn-secondary">사용 방법 · 단축키</a>
+        </div>
+        <div class="program-detail-visual">
+          <img src="images/programs/ssolview_real.png" alt="쏠뷰(SSolView) 실행 화면" />
         </div>
       </div>
 
       <article class="program-detail-section">
-        <h3>Windows에서 사진을 확인할 뷰어가 필요하신가요?</h3>
+        <h3>Windows에서 빠르고 가벼운 사진 뷰어가 필요하신가요?</h3>
         <ul>
-          <li>Windows 환경에서 사용하는 사진 뷰어</li>
-          <li>개인용뿐 아니라 회사 등 상업적 용도로도 사용 가능</li>
+          <li><strong>C++20 · Win32 · Direct2D 네이티브 엔진 :</strong> 무거운 프레임워크 없이 즉각적으로 열리고 부드럽게 넘겨집니다.</li>
+          <li><strong>개인·기업 무료(상업적 사용 가능) :</strong> 개인 PC는 물론 회사·기관 등 업무 환경에서도 별도 라이선스 비용 없이 사용할 수 있습니다.</li>
+          <li><strong>별도 OS 코덱 설치 불필요 :</strong> Microsoft Store 유료·별도 확장 없이 HEIC, AVIF, WebP, APNG 등 최신 이미지 포맷을 바로 열어봅니다.</li>
+          <li><strong>쾌적한 대량 폴더 탐색 :</strong> 비동기 로딩과 인접 사진 미리 읽기(프리페치)로 사진이 많은 폴더에서도 끊김 없이 이동합니다.</li>
         </ul>
-        <p>PC에 보관한 사진을 열어 확인할 때 사용할 수 있습니다. 개인 사진을 감상하거나 업무용 이미지를 확인할 때 쏠뷰(SSolView)를 이용해 보세요.</p>
-      </article>
-
-      <article class="program-detail-section program-detail-notice">
-        <h3>사용 환경 및 이용 안내</h3>
         <p>
-          쏠뷰(SSolView)는 Windows용 프로그램이며 상업적 용도로 사용할 수 있습니다.
-          지원하는 Windows 버전과 파일 형식 등 세부 사항은 배포 파일에 포함된 안내를 확인해 주세요.
+          쏠뷰(SSolView)는 폭넓은 이미지 형식 호환성과 빠른 열기·이동에 집중해 만든 Windows 전용 사진 뷰어입니다.
+          일상 사진 감상부터 업무용 이미지 검수까지 가볍고 깔끔하게 사용해 보세요.
         </p>
       </article>
 
+      <article class="program-detail-section">
+        <h3>주요 기능 및 지원 포맷 (v1.0.0)</h3>
+        <ul>
+          <li><strong>25종 이미지 포맷 기본 지원 :</strong>
+            JPEG(<code>.jpg</code>, <code>.jpeg</code>, <code>.jpe</code>, <code>.jfif</code>),
+            PNG·APNG(<code>.png</code>, <code>.apng</code>),
+            WebP 정지·애니메이션(<code>.webp</code>),
+            GIF 애니메이션(<code>.gif</code>),
+            AVIF(<code>.avif</code>),
+            HEIC·HEIF(<code>.heic</code>, <code>.heif</code>),
+            BMP·DIB(<code>.bmp</code>, <code>.dib</code>),
+            TIFF(<code>.tif</code>, <code>.tiff</code>),
+            ICO(<code>.ico</code>),
+            JXR·WDP·HDP(<code>.jxr</code>, <code>.wdp</code>, <code>.hdp</code>),
+            TGA(<code>.tga</code>),
+            QOI(<code>.qoi</code>),
+            Netpbm(<code>.pbm</code>, <code>.pgm</code>, <code>.ppm</code>, <code>.pnm</code>)
+          </li>
+          <li><strong>자체 코덱 동봉 &amp; 정확한 색상·방향 표현 :</strong>
+            <code>libjpeg-turbo</code>, <code>libwebp</code>, <code>libheif</code>, <code>Little CMS 2</code> 코덱을 앱 전용으로 내장해
+            시스템 설정을 변경하지 않으며, EXIF 자동 회전(JPEG·WebP)과 ICC·CMYK→sRGB 색상 변환을 지원합니다.
+          </li>
+          <li><strong>직관적인 상단 툴바 &amp; 정밀 확대·축소 :</strong>
+            이전·다음·열기 버튼, 창 맞춤(<code>100%</code>)을 중앙 기준으로 하는 확대 슬라이더(<code>15% ~ 750%</code>),
+            확대(<code>+</code>)·축소(<code>-</code>)·왼쪽 90도 회전(<code>↺</code>)·오른쪽 90도 회전(<code>↻</code>) 버튼을 한눈에 배치했습니다.
+          </li>
+          <li><strong>간편한 이미지 확장자 연결 :</strong>
+            설치 시 25종 이미지 확장자가 Windows 연결 프로그램 목록에 자동 등록되며, 설치 완료 화면에서
+            <strong>쏠뷰 실행하기</strong>와 <strong>기본 앱 설정 열기</strong>를 바로 선택할 수 있습니다.
+          </li>
+        </ul>
+      </article>
+
       <article class="program-detail-section" id="usage">
-        <h3>사용 방법</h3>
+        <h3>사용 방법 및 단축키</h3>
         <ol>
-          <li>쏠뷰(SSolView)를 Windows PC에 설치하거나 실행합니다</li>
-          <li>프로그램에서 확인할 사진 파일을 엽니다</li>
-          <li>열린 사진을 확인합니다</li>
+          <li>쏠뷰(SSolView) 설치 파일을 실행해 Windows PC에 설치합니다.</li>
+          <li>설치 완료 화면에서 <strong>기본 앱 설정 열기</strong>를 통해 PNG·JPG 등 자주 쓰는 사진 확장자의 기본 앱으로 쏠뷰를 지정할 수 있습니다.</li>
+          <li>사진 파일을 더블 클릭하거나, 쏠뷰 실행 후 상단 열기 버튼(<kbd>Ctrl</kbd>+<kbd>O</kbd>) 또는 드래그 앤 드롭으로 사진을 엽니다.</li>
+          <li>마우스 휠로 이전·다음 사진을 넘기고, <kbd>Ctrl</kbd>+마우스 휠이나 상단 슬라이더로 자유롭게 확대·축소해 감상합니다.</li>
         </ol>
+        <div class="program-detail-table-wrap">
+          <table class="program-detail-table">
+            <thead>
+              <tr>
+                <th>입력 / 단축키</th>
+                <th>동작</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><kbd>Ctrl</kbd> + <kbd>O</kbd> / 파일 드래그 앤 드롭</td>
+                <td>사진 열기</td>
+              </tr>
+              <tr>
+                <td>마우스 휠 / <kbd>←</kbd> <kbd>→</kbd> / <kbd>PageUp</kbd> <kbd>PageDown</kbd> / <kbd>Space</kbd></td>
+                <td>이전 · 다음 사진 이동</td>
+              </tr>
+              <tr>
+                <td><kbd>Ctrl</kbd> + 마우스 휠 / <kbd>+</kbd> <kbd>-</kbd></td>
+                <td>확대 · 축소 (15% ~ 750%)</td>
+              </tr>
+              <tr>
+                <td><kbd>0</kbd> / <kbd>1</kbd></td>
+                <td>화면 맞춤 (100%) / 실제 크기 (1:1)</td>
+              </tr>
+              <tr>
+                <td>마우스 왼쪽 드래그</td>
+                <td>확대된 이미지 이동</td>
+              </tr>
+              <tr>
+                <td><kbd>Home</kbd> / <kbd>End</kbd></td>
+                <td>폴더의 처음 · 마지막 사진으로 이동</td>
+              </tr>
+              <tr>
+                <td><kbd>F11</kbd> / <kbd>Esc</kbd></td>
+                <td>전체 화면 전환 / 해제</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="program-detail-section program-detail-notice">
+        <h3>사용 환경 및 설치 전 꼭 확인해 주세요</h3>
+        <ul>
+          <li><strong>지원 운영체제 :</strong> Windows 10 / 11 (64-bit x64)</li>
+          <li><strong>상업적 이용 가능(무료 배포) :</strong> 개인 및 기업·관공서에서 무료로 사용할 수 있으며, 무료 제공 프로그램 특성상 우측 상단 468×60 영역에 안내 배너가 표시됩니다. 오프라인 환경에서도 사진 열람 기능은 제한 없이 정상 동작합니다.</li>
+          <li><strong>미서명 EXE 설치 시 SmartScreen 안내 :</strong> 코드 서명이 없는 설치 파일을 실행할 때 Windows SmartScreen의 <em>'Windows의 PC 보호'</em> 창이 표시될 수 있습니다. 공식 배포 파일인지 확인하신 뒤 <strong>추가 정보 → 실행</strong>을 선택해 설치를 진행해 주세요.</li>
+          <li><strong>제휴 안내 :</strong> 프로그램 내 일부 배너는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</li>
+        </ul>
       </article>
 
       <article class="program-detail-section" id="ssolview-download">
         <h3>다운로드 안내</h3>
-        <p>다운로드 링크는 준비 중입니다. 프로그램 이용에 관한 문의는 아래 문의하기를 이용해 주세요.</p>
+        <p>
+          <strong>쏠뷰(SSolView) v1.0.0</strong> Windows x64 설치 파일 배포 및 Microsoft Store(MSIX) 정식 출시를 준비하고 있습니다.
+          공개 다운로드 링크가 연결되는 즉시 이 영역에서 바로 내려받으실 수 있습니다.
+        </p>
         <div class="program-detail-btns">
           <a href="index.html#contact" class="btn-primary">프로그램 문의하기</a>
           <a href="index.html#programs" class="btn-secondary">전체 프로그램 보기</a>

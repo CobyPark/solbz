@@ -488,6 +488,45 @@ body {
   height: auto;
 }
 
+.program-detail-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+.program-detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+.program-detail-table th,
+.program-detail-table td {
+  border: 1px solid #e2e8ee;
+  padding: 10px 14px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.program-detail-table th {
+  background: #f5f8fb;
+  color: #222;
+  font-weight: 700;
+}
+
+.program-detail-table kbd {
+  display: inline-block;
+  padding: 2px 7px;
+  font-family: Consolas, monospace;
+  font-size: 0.85rem;
+  color: #1d3557;
+  background: #eef3f8;
+  border: 1px solid #cfdbe6;
+  border-radius: 5px;
+}
+
 .program-detail-btns .btn-primary,
 .program-detail-btns .btn-secondary {
   color: #fff;
