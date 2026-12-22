@@ -1,8 +1,8 @@
 {
   "latestVersion": "1.0.0",
   "changelogUrl": "https://solbz.co.kr/ssolview/changelog.html",
-  "installerUrl": "",
-  "installerSha256": "",
+  "installerUrl": "https://github.com/solsolbz/SsolView/releases/download/v1.0.0/ssolview-1.0.0-windows-x64-unsigned.exe",
+  "installerSha256": "d45deac4f57b70809b3db0e4bed242994b4b7f539221309f6e60292c08ed0209",
   "downloadPageUrl": "https://solbz.co.kr/ssolview.html",
   "storeUrl": ""
 }
