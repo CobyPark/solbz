@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="쏠미디(Ssolmedia) v1.0.0 - MP4, MKV, AVI, MP3, FLAC부터 MXF, DSF, APE, RMVB 등 100종 이상 희귀 미디어 포맷까지 빠르게 재생하는 상업적 사용 가능한 Windows 전용 네이티브 미디어 플레이어입니다.">
+  <meta property="og:title" content="쏠미디(Ssolmedia) v1.0.0 - 솔루션 비제트">
+  <meta property="og:description" content="동영상 풀 모드와 음악 전용 미니 LED 덱, 100+ 포맷과 한국어 SMI 자막을 지원하는 Windows 전용 무료 미디어 플레이어 (상업적 사용 가능)">
+  <meta property="og:image" content="https://solbz.co.kr/images/programs/ssolmedia_real.png">
+  <meta property="og:url" content="https://solbz.co.kr/ssolmedia.html">
+  <title>쏠미디(Ssolmedia) - 솔루션 비제트</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+  <!-- 파비콘 -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/programs/ssolmedia-logo.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/programs/ssolmedia-logo.png">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8588372040849412"
+    crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <!-- 헤더 (index.html과 동일) -->
+  <div class="container">
+    <header class="header">
+      <h1 class="logo"><a href="index.html">Solution BZ</a></h1>
+      <nav class="nav">
+        <ul>
+          <li class="nav-dropdown">
+            <span class="nav-dropdown-toggle">전체 프로그램</span>
+            <ul class="nav-dropdown-menu">
+              <li><a href="bss.html">BZ SMB Settings</a></li>
+              <li><a href="solar.html">Solar BZ</a></li>
+              <li><a href="ssolzip.html">쏠집(SSolZip)</a></li>
+              <li><a href="ssolview.html">쏠뷰(SSolView)</a></li>
+              <li><a href="ssolmedia.html">쏠미디(Ssolmedia)</a></li>
+              <li><a href="ssolplay.html">쏠플레이(핸드폰)</a></li>
+            </ul>
+          </li>
+          <li><a href="profile.html">대표 소개</a></li>
+          <li><a href="blogs.html">블로그</a></li>
+          <li><a href="index.html#contact">제품 및 강의 문의</a></li>
+        </ul>
+      </nav>
+    </header>
+  </div>
+
+  <!-- 프로그램 상세 -->
+  <section class="program-detail" id="program-detail">
+    <div class="inner">
+      <div class="program-detail-hero">
+        <div style="margin-bottom: 16px;">
+          <img src="images/programs/ssolmedia-logo.png" alt="쏠미디 로고" style="width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 6px 18px rgba(14, 116, 144, 0.25);" />
+        </div>
+        <span class="program-detail-badge">Windows x64 · 상업적 사용 가능</span>
+        <h2>쏠미디(Ssolmedia) <span class="program-detail-version">v1.0.0</span></h2>
+        <p class="program-detail-tagline">
+          MP4·MKV·MP3·FLAC부터 방송·스튜디오 희귀 포맷까지 100종 이상을 재생하는 동영상·음악 듀얼 레이아웃 Windows 네이티브 미디어 플레이어
+        </p>
+        <div class="program-detail-btns">
+          <a href="https://github.com/solsolbz/ssolmedia/releases/download/v1.0.0/ssolmedia-1.0.0-windows-x64-unsigned.exe" class="btn-primary" download>v1.0.0 다운로드</a>
+          <a href="#usage" class="btn-secondary">사용 방법 · 단축키</a>
+        </div>
+        <div class="program-detail-visual">
+          <img src="images/programs/ssolmedia_real.png" alt="쏠미디(Ssolmedia) 실행 화면" />
+        </div>
+      </div>
+
+      <article class="program-detail-section">
+        <h3>회사에서도 안심하고 쓸 수 있는 다기능 동영상·음악 플레이어가 필요하신가요?</h3>
+        <ul>
+          <li><strong>C++20 · Win32 네이티브 + LGPL libmpv 엔진 :</strong> 별도 코덱팩 설치 없이 4K/HEVC/AV1 영상과 무손실 고해상도 음원을 하드웨어 가속(D3D11VA)으로 부드럽게 재생합니다.</li>
+          <li><strong>개인·기업 무료(상업적 사용 가능) :</strong> 개인 PC는 물론 회사·기관·관공서 등 업무 환경에서도 라이선스 걱정 없이 무료로 설치해 사용할 수 있습니다.</li>
+          <li><strong>동영상 풀 모드 &amp; 음악 미니 LED 모드 자동 전환 :</strong> 영상을 열면 몰입형 시네마 풀 레이아웃으로, 음악을 열면 화면 공간을 차지하지 않는 콤팩트 3단 미니 LED 오디오 덱으로 자동 전환됩니다.</li>
+          <li><strong>100+ 기본·희귀 포맷 원클릭 연결 :</strong> MP4, MKV, AVI, MP3, FLAC은 물론 방송용 MXF, 구형 RM/RMVB, 하이레스 DSD(DSF/DFF), 무손실 APE/WV/TAK/TTA, 트래커 음원까지 한 번에 지원합니다.</li>
+        </ul>
+        <p>
+          쏠미디(Ssolmedia)는 별도 코덱 설치나 기업용 라이선스 제약 없이 동영상 감상과 음악 재생을 모두 쾌적하게 즐길 수 있도록 설계한 Windows 전용 미디어 플레이어입니다.
+        </p>
+      </article>
+
+      <article class="program-detail-section">
+        <h3>주요 기능 및 지원 포맷 (v1.0.0)</h3>
+        <ul>
+          <li><strong>동영상·오디오·재생목록 100종 이상 지원 :</strong>
+            동영상 — <code>.mp4</code>, <code>.mkv</code>, <code>.avi</code>, <code>.mov</code>, <code>.wmv</code>, <code>.webm</code>, <code>.flv</code>, <code>.ts</code>, <code>.m2ts</code>, <code>.mxf</code>, <code>.rm</code>, <code>.rmvb</code>, <code>.dv</code>, <code>.wtv</code>, <code>.bik</code>, <code>.hevc</code>, <code>.av1</code> 등 58종 /
+            오디오 — <code>.mp3</code>, <code>.flac</code>, <code>.wav</code>, <code>.aac</code>, <code>.m4a</code>, <code>.ogg</code>, <code>.opus</code>, <code>.wma</code>, <code>.alac</code>, <code>.ape</code>, <code>.wv</code>, <code>.tta</code>, <code>.tak</code>, <code>.dsf</code>, <code>.dff</code>, <code>.ac3</code>, <code>.dts</code>, <code>.mod</code>, <code>.mid</code> 등 61종 /
+            재생목록 — <code>.m3u</code>, <code>.m3u8</code>, <code>.pls</code>, <code>.xspf</code>, <code>.asx</code>, <code>.cue</code>
+          </li>
+          <li><strong>음악 전용 미니 LED 오디오 덱 :</strong>
+            MP3·FLAC 등 음악 파일 재생 시 영상 영역을 제거한 3단 미니 UI로 전환됩니다. 실시간 20×11 블루 LED 스펙트럼, 코덱·비트레이트(kbps)·샘플레이트(kHz) 정보, 직관적인 아이콘 전용 전송 버튼, <code>한곡반복 ↔ 셔플</code> 상호 배제 로직을 제공합니다.
+          </li>
+          <li><strong>독립형 다크 재생목록 창 (<kbd>F6</kbd>) :</strong>
+            메인 창과 별도의 다크 테마 창으로 열리며, 파일·폴더 드래그 추가, 자연 정렬(<code>ep2 &lt; ep10</code>), 체크박스 선택 삭제 및 전체 삭제 기능을 지원합니다.
+          </li>
+          <li><strong>한국어 SMI·CP949 자막 자동 변환 &amp; 전용 자막 메뉴 :</strong>
+            구형 한글 <code>.smi</code>/<code>.sami</code> 자막과 CP949·UTF-16 인코딩 <code>.srt</code>/<code>.ass</code> 자막을 깨짐 없이 자동 변환해 표시합니다. 하단 <strong>자막</strong> 버튼으로 외부 자막 열기, 표시 토글, 싱크 ±0.5초, 글자 크기, 내장 자막 트랙 전환을 바로 제어할 수 있습니다.
+          </li>
+          <li><strong>동영상 몰입 제어 &amp; 정밀 배속 :</strong>
+            전체화면 재생 시 2.5초간 마우스 움직임이 없으면 하단 재생바와 마우스 커서가 함께 자동 숨김 처리됩니다. 버튼 클릭(<code>0.75x ~ 2.0x</code>)뿐 아니라 <kbd>C</kbd>/<kbd>X</kbd> 키로 <strong>0.05배속 단위</strong> 정밀 조절, A-B 구간 반복, 프레임 단위 이동, 5종 EQ 프리셋, PNG 화면 캡처, 최근 200개 파일 이어보기를 지원합니다.
+          </li>
+        </ul>
+      </article>
+
+      <article class="program-detail-section" id="usage">
+        <h3>사용 방법 및 단축키</h3>
+        <ol>
+          <li>쏠미디(Ssolmedia) 설치 파일을 실행해 Windows PC에 설치합니다. (관리자 권한 불필요)</li>
+          <li>설치 시 100종 이상의 동영상·음악 확장자가 Windows 연결 프로그램 및 탐색기 우클릭(<strong>쏠미디로 재생</strong> · <strong>재생목록에 추가</strong>) 메뉴에 자동 등록됩니다.</li>
+          <li>동영상 또는 음악 파일을 더블 클릭하거나 창으로 끌어다 놓으면 포맷에 맞는 레이아웃(동영상 풀 모드 / 음악 미니 모드)으로 즉시 재생됩니다.</li>
+          <li>화면 우클릭 메뉴 또는 하단 <strong>자막</strong>·<strong>EQ</strong>·<strong>배속</strong> 버튼으로 세부 옵션을 조절할 수 있습니다.</li>
+        </ol>
+        <div class="program-detail-table-wrap">
+          <table class="program-detail-table">
+            <thead>
+              <tr>
+                <th>입력 / 단축키</th>
+                <th>동작</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><kbd>Space</kbd></td>
+                <td>재생 / 일시정지</td>
+              </tr>
+              <tr>
+                <td><kbd>←</kbd> / <kbd>→</kbd> (<kbd>Ctrl</kbd> · <kbd>Shift</kbd>)</td>
+                <td>5초 이동 (Ctrl: 1초, Shift: 30초 탐색)</td>
+              </tr>
+              <tr>
+                <td><kbd>↑</kbd> / <kbd>↓</kbd> · 마우스 휠 / <kbd>M</kbd></td>
+                <td>볼륨 조절 (0 ~ 150%) / 음소거 토글</td>
+              </tr>
+              <tr>
+                <td><kbd>Enter</kbd> · <kbd>F11</kbd> · 더블 클릭 / <kbd>Esc</kbd></td>
+                <td>전체화면 전환 / 전체화면 해제</td>
+              </tr>
+              <tr>
+                <td><kbd>C</kbd> / <kbd>X</kbd> / <kbd>Z</kbd></td>
+                <td>재생 속도 +0.05x / -0.05x 정밀 조절 / 1.0x 초기화</td>
+              </tr>
+              <tr>
+                <td><kbd>F6</kbd> / <kbd>PgUp</kbd> · <kbd>PgDn</kbd></td>
+                <td>독립 재생목록 창 열기·닫기 / 이전·다음 파일 재생</td>
+              </tr>
+              <tr>
+                <td><kbd>L</kbd> / <kbd>Alt</kbd>+<kbd>H</kbd> (<kbd>V</kbd>) / <kbd>,</kbd> · <kbd>.</kbd></td>
+                <td>외부 자막 열기 / 자막 표시 토글 / 자막 싱크 ±0.5초</td>
+              </tr>
+              <tr>
+                <td><kbd>D</kbd> / <kbd>F</kbd> / <kbd>[</kbd> · <kbd>]</kbd> · <kbd>\</kbd></td>
+                <td>이전·다음 프레임 이동 / 구간 반복(A-B) 설정·해제</td>
+              </tr>
+              <tr>
+                <td><kbd>Ctrl</kbd>+<kbd>E</kbd> / <kbd>Ctrl</kbd>+<kbd>T</kbd> / <kbd>Tab</kbd></td>
+                <td>현재 화면 PNG 캡처 / 항상 위 토글 / 재생 정보 OSD 표시</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="program-detail-section program-detail-notice">
+        <h3>사용 환경 및 설치 전 꼭 확인해 주세요</h3>
+        <ul>
+          <li><strong>지원 운영체제 :</strong> Windows 10 / 11 (64-bit x64)</li>
+          <li><strong>상업적 이용 가능(무료 배포) :</strong> 개인 및 기업·관공서에서 무료로 사용할 수 있으며, 무료 제공 프로그램 특성상 동영상 모드 우측 상단 468×60 영역과 음악 미니 모드 우측 하단 320×50 영역에 안내 배너가 표시됩니다. 전체화면 재생 시 배너는 자동 숨김 처리되며, 오프라인 환경에서도 모든 재생 기능은 제한 없이 정상 동작합니다.</li>
+          <li><strong>미서명 EXE 설치 시 SmartScreen 안내 :</strong> 코드 서명이 없는 설치 파일을 실행할 때 Windows SmartScreen의 <em>'Windows의 PC 보호'</em> 창이 표시될 수 있습니다. 공식 배포 파일인지 확인하신 뒤 <strong>추가 정보 → 실행</strong>을 선택해 설치를 진행해 주세요.</li>
+          <li><strong>제휴 및 오픈소스 안내 :</strong> 프로그램 내 일부 배너는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다. 동봉된 <code>libmpv-2.dll</code> 구성 요소는 GNU LGPL v2.1+ 라이선스(동적 링크)를, <code>vulkan-1.dll</code>은 Apache-2.0 라이선스를 준수하며 대응 소스 안내 및 라이선스 원문이 설치 폴더에 함께 제공됩니다.</li>
+        </ul>
+      </article>
+
+      <article class="program-detail-section" id="ssolmedia-download">
+        <h3>다운로드</h3>
+        <p>
+          <strong>쏠미디(Ssolmedia) v1.0.0</strong> Windows x64 설치 파일(<code>ssolmedia-1.0.0-windows-x64-unsigned.exe</code>, 약 42.3MB · 내장 코덱/엔진 포함)을 바로 내려받아 설치할 수 있습니다.
+          업데이트 안내 및 변경 사항은 <a href="ssolmedia/changelog.html" target="_blank" rel="noopener noreferrer">업데이트 내역</a>에서 확인하실 수 있습니다.
+        </p>
+        <div class="program-detail-btns">
+          <a href="https://github.com/solsolbz/ssolmedia/releases/download/v1.0.0/ssolmedia-1.0.0-windows-x64-unsigned.exe" class="btn-primary" download>쏠미디 v1.0.0 다운로드 (Windows x64)</a>
+          <a href="index.html#programs" class="btn-secondary">전체 프로그램 보기</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 하단 : 사업자 정보 (index.html과 동일) -->
+  <!-- 광고 영역 -->
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; max-width: 860px; margin: 0 auto; padding: 16px 0; overflow-x: auto;">
+    <!-- BEGIN AADS AD UNIT 2465665 -->
+    <div id="frame" style="width: 320px;margin: auto;z-index: 99998;height: auto">
+      <iframe data-aa='2465665' src='//ad.a-ads.com/2465665/?size=320x50'
+        style='border:0; padding:0; width:320px; height:50px; overflow:hidden;display: block;margin: auto'></iframe>
+    </div>
+    <!-- END AADS AD UNIT 2465665 -->
+    <!-- BEGIN AADS AD UNIT 2466685 -->
+    <div id="frame" style="width: 468px;margin: auto;z-index: 99998;height: auto">
+      <iframe data-aa='2466685' src='//ad.a-ads.com/2466685/?size=468x60'
+        style='border:0; padding:0; width:468px; height:60px; overflow:hidden;display: block;margin: auto'></iframe>
+    </div>
+    <!-- END AADS AD UNIT 2466685 -->
+  </div>
+  <!-- //광고 영역 -->
+
+  <footer class="footer">
+    <div class="inner">
+      <div>
+        <img class="ftr_logo" src="images/logo.png" alt="솔루션 비제트 로고" />
+      </div>
+      <div class="info">
+        <ul>
+          <li>회사명 : 솔루션 비제트</li>
+          <li>대표자 : 박영</li>
+          <li>주소 : 서울특별시 마포구 성미산로1길68-24 101호</li>
+          <li>이메일 : mail@solbz.co.kr </li>
+        </ul>
+        <ul>
+          <li>팩스 : 0504-229-2760</li>
+          <li>사업자등록번호 : 123-65-20119</li>
+          <li>통신판매업신고 : 제 2024-경남김해-0729 호</li>
+        </ul>
+      </div>
+      <p>COPYRIGHT (c) 솔루션 비제트 ALL RIGHTS RESERVED.</p>
+      <p>저작권 관련 수정 필요 내용이 있을 경우 이메일 혹은 전화로 연락 주시면 최대한 빠르게 수정 진행하겠습니다.</p>
+      <p class="footer-privacy">개인정보처리방침 안내 : 솔루션 비제트는 문의 응대 등 서비스 제공을 위해 이름·연락처·이메일 등 최소한의 개인정보를 필요한 기간 동안만 수집·보관하며, 관련 법령에 따라 안전하게 관리합니다. 서비스 개선 및 광고 제공을 위해 쿠키가 사용될 수 있으며, 자세한 사항은 이메일 또는 전화로 문의하실 수 있습니다.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+  <!-- BEGIN AADS AD UNIT 2465668 -->
+  <div style="position: absolute; z-index: 99999">
+      <input autocomplete="off" type="checkbox" id="aadsstickymxo10nn7" hidden />
+      <div style="padding-top: 0; padding-bottom: 90px;">
+        <div style="width:728px;height:90px;position:fixed;text-align:center;font-size:0;bottom:0;left:0;right:0;margin:auto">
+          <label for="aadsstickymxo10nn7" style="top: -24px; right: 0;; position: absolute;border-radius: 4px; background: rgba(248, 248, 249, 0.70); padding: 4px;z-index: 99999;cursor:pointer">
+            <svg fill="#000000" height="16px" width="16px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490">
+              <polygon points="456.851,0 245,212.564 33.149,0 0.708,32.337 212.669,245.004 0.708,457.678 33.149,490 245,277.443 456.851,490 489.292,457.678 277.331,245.004 489.292,32.337 "/>
+            </svg>
+          </label>
+          <div id="frame" style="width: 728px;margin: auto;z-index: 99998;height: auto"><iframe data-aa=2465668 src=//ad.a-ads.com/2465668/?size=728x90 style='border:0; padding:0; width:728px; height:90px; overflow:hidden; margin: auto'></iframe></div>
+        </div>
+        <style>
+      #aadsstickymxo10nn7:checked + div {
+        display: none;
+      }
+    </style>
+    </div></div>
+  <!-- END AADS AD UNIT 2465668 -->
+</body>
+</html>
